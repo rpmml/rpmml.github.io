@@ -38,6 +38,15 @@ permalink: /:path/
 
 <p><b>Prerequisites:</b> This course is designed for graduate students and advanced undergraduates. Students should be very comfortable with Python. Machine learning experience at the level of ECE 364 or COS 324 ("Introduction to Machine Learning") is expected. The following prerequisites are recommended but not required: ECE 346 / COS 348 / MAE 346 ("Intelligent Robotic Systems") and MAE 345 / ECE 345 / COS 346 / MAE 549 ("Introduction to Robotics").</p>
 
+<div class="enrollment-notice">
+<p><b>Enrollment:</b> Undergraduate enrollment for Spring 2027 is full. Graduate students may still enroll.</p>
+{% if site.waitlist_form_url and site.waitlist_form_url != '' %}
+<p>Undergraduates who would like to be considered if a spot opens should fill out the <a href="{{ site.waitlist_form_url }}">waitlist form</a>. There is no need to email the instructor separately; everyone on the waitlist will be contacted if space becomes available.</p>
+{% else %}
+<p>A waitlist form for undergraduates will be posted here shortly.</p>
+{% endif %}
+</div>
+
 <p><b>Course structure:</b>
 <ul>
 <li><b>Lectures.</b> The instructor lectures on a planning problem and its standard algorithms.</li>

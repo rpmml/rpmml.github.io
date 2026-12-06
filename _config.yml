@@ -78,3 +78,7 @@ liquid:
   strict_filters: true
 
 favicon_ico: "/assets/images/robot-favicon.png"
+
+# Undergraduate waitlist. Paste the Google Form URL here to make the
+# enrollment notice on the overview page link to it.
+waitlist_form_url: 'https://forms.gle/8Wks2yPmdVPkERa56'

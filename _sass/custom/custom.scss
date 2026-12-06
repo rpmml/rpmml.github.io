@@ -55,3 +55,19 @@ summary {
     }
   }
 }
+
+.enrollment-notice {
+  background-color: rgba(114, 83, 237, 0.08);
+  border-left: 4px solid $purple-100;
+  border-radius: $border-radius;
+  padding: 0.9em 1.2em;
+  margin: 1.5em 0;
+
+  p {
+    margin-bottom: 0.5em;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
