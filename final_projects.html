@@ -17,12 +17,30 @@ nav_order: 2.75
   <p>You can work on your own or in a group of up to four people. You’ll spend a good chunk of
     the semester on your project, so please pick something that you think will be fun.</p>
 
-  <nav class="project-dates" aria-label="Final project deadlines">
-    <a href="#proposal"><span>Feb 12</span><strong>Proposal</strong><span>Pitch your research question.</span></a>
-    <a href="#update-1"><span>Mar 5</span><strong>Update 1</strong><span>Explain how you’ll test your hypothesis.</span></a>
-    <a href="#update-2"><span>Apr 2</span><strong>Update 2</strong><span>Interpret your results and plan a follow-up experiment.</span></a>
-    <a href="#presentation"><span>Apr 20 or 22</span><strong>Presentation</strong><span>Present your findings to the class.</span></a>
-    <a href="#report"><span>May 4</span><strong>Final report</strong><span>Write up your work as a research paper.</span></a>
+  {% capture proposal_downloads %}{% include project-downloads.html file="proposal" label="Proposal" %}{% endcapture %}
+  {% capture update1_downloads %}{% include project-downloads.html file="update1" label="Update 1" %}{% endcapture %}
+  {% capture update2_downloads %}{% include project-downloads.html file="update2" label="Update 2" %}{% endcapture %}
+
+  <h2 id="deadlines">Deadlines and templates</h2>
+  <nav class="project-dates" aria-labelledby="deadlines">
+    <div>
+      <a class="project-milestone" href="#proposal"><span>Feb 12</span><strong>Proposal</strong><span>Pitch your research question.</span></a>
+      {{ proposal_downloads }}
+    </div>
+    <div>
+      <a class="project-milestone" href="#update-1"><span>Mar 5</span><strong>Update 1</strong><span>Explain how you’ll test your hypothesis.</span></a>
+      {{ update1_downloads }}
+    </div>
+    <div>
+      <a class="project-milestone" href="#update-2"><span>Apr 2</span><strong>Update 2</strong><span>Interpret your results and plan a follow-up experiment.</span></a>
+      {{ update2_downloads }}
+    </div>
+    <div>
+      <a class="project-milestone" href="#presentation"><span>Apr 20 or 22</span><strong>Presentation</strong><span>Present your findings to the class.</span></a>
+    </div>
+    <div>
+      <a class="project-milestone" href="#report"><span>May 4</span><strong>Final report</strong><span>Write up your work as a research paper.</span></a>
+    </div>
   </nav>
 
   <section aria-labelledby="project-ideas">
@@ -43,7 +61,10 @@ nav_order: 2.75
   </section>
 
   <section aria-labelledby="proposal">
-    <h2 id="proposal">Project proposal</h2>
+    <div class="project-heading">
+      <h2 id="proposal">Project proposal</h2>
+      {{ proposal_downloads }}
+    </div>
     <p>Your proposal is a short written pitch for your project. Start with your
       <strong>research question</strong>. A good question is specific enough that you can
       describe an experiment that would help answer it.</p>
@@ -63,7 +84,10 @@ nav_order: 2.75
   </section>
 
   <section aria-labelledby="update-1">
-    <h2 id="update-1">Project update 1</h2>
+    <div class="project-heading">
+      <h2 id="update-1">Project update 1</h2>
+      {{ update1_downloads }}
+    </div>
     <p>By the first update, you should have a <strong>falsifiable hypothesis</strong>.
       A hypothesis is a proposed answer to your research question. To check whether it’s
       falsifiable, try to describe a result that would convince you that you were wrong.</p>
@@ -84,7 +108,10 @@ nav_order: 2.75
   </section>
 
   <section aria-labelledby="update-2">
-    <h2 id="update-2">Project update 2</h2>
+    <div class="project-heading">
+      <h2 id="update-2">Project update 2</h2>
+      {{ update2_downloads }}
+    </div>
     <p>Include a plot or table showing the results of your experiment. Explain your choice
       of baseline and how you made the comparison fair. Show how much the results vary
       across trials and explain how you handled failures.</p>

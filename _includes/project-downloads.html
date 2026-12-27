@@ -1,0 +1,5 @@
+{% assign template_path = '/assets/pdf/hw/spring2027/final_project_' | append: include.file %}
+<span class="project-downloads">
+  <a href="{{ template_path | append: '.pdf' | relative_url }}" aria-label="{{ include.label }} template (PDF)">PDF</a>
+  <a href="{{ template_path | append: '.zip' | relative_url }}" aria-label="{{ include.label }} LaTeX source (.zip)" download>LaTeX (.zip)</a>
+</span>
