@@ -9,10 +9,7 @@ Jan 28
 : **Lecture**{: .label .label-purple }Graph Search and Heuristics
 
 Feb 2
-: **Paper**{: .label .label-green }[Deploying Ten Thousand Robots](https://arxiv.org/abs/2410.21415)
-
-Feb 4
 : **Lecture**{: .label .label-purple }Factored States, Operators and Relaxations
 
-Feb 9
+Feb 4
 : **Paper**{: .label .label-green }[SymSkill](https://symskill.github.io/)
