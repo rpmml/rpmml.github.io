@@ -28,7 +28,7 @@
       minutes: 5
       sky: "#ffe1cc"
       description: >-
-        Implement part of the main paper. Show the class how it works and share your code. We encourage you to use AI tools.
+        Implement part of the main paper. Show the class how it works and share your code. You are welcome to use Language Model Tools for the implementation. If you do, explain how you used them.
 
 - id: small
   title: Small roles
