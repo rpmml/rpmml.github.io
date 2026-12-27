@@ -1,11 +1,11 @@
 ---
 layout: home
-title: HW Instructions
-nav_order: 4
+title: Problem Sets
+nav_order: 2.6
 ---
 
-# Homework Instructions
+# Problem Sets
 
 ---
 
-Homework instructions for Spring 2027 are to be announced.
+Problem set instructions for Spring 2027 will be posted here.

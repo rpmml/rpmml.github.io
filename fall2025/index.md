@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Fall 2025
-nav_order: 7
+nav_exclude: true
 has_children: true
 has_toc: false
 permalink: /fall2025/
@@ -11,6 +11,13 @@ permalink: /fall2025/
 <h3 style="margin-top: 1em">Princeton University, Fall 2025</h3>
 <hr style="margin: 1em 0">
 <p><i>This page is an archive of the Fall 2025 offering of the course. See the <a href="/">current course website</a>.</i></p>
+{% assign archive_pages = site.pages | where: "parent", page.title | sort: "nav_order" %}
+<nav aria-label="Fall 2025 course pages">
+  {% for item in archive_pages %}
+    <a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% unless forloop.last %} · {% endunless %}
+  {% endfor %}
+</nav>
+
 <p><b>Instructor:</b> <a href="https://tomsilver.github.io">Tom Silver</a></p>
 
 <p><b>Time:</b> Tuesday, Thursday 10:40 AM-12:00 PM</p>
