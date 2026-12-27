@@ -1,9 +1,6 @@
 ---
-title: Conclusion
+title: "Conclusion"
 ---
-
-Apr 15
-: **Lecture**{: .label .label-purple }Guest Lecture
 
 Apr 20
 : **Project**{: .label .label-yellow }Final Project Presentations
