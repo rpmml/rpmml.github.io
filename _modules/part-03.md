@@ -1,30 +1,24 @@
 ---
-title: "Part 3: Search, Abstraction and Task and Motion Planning"
+title: "Part 3: Continuous Planning"
 ---
 
 Mar 25
-: **Lecture**{: .label .label-purple }Graph Search and Heuristics
+: **Paper**{: .label .label-green }[DISCO: Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions](https://arxiv.org/abs/2610.25785)
 
 Mar 30
-: **Paper**{: .label .label-green }[Deploying Ten Thousand Robots](https://arxiv.org/abs/2410.21415)
+: **Lecture**{: .label .label-purple }Motion Planning
 
 Apr 1
-: **Lecture**{: .label .label-purple }Factored States, Operators and Relaxations
+: **Paper**{: .label .label-green }[Neural MP](https://mihdalal.github.io/neuralmotionplanner/)
 
 Apr 2
 : **Project**{: .label .label-yellow }Final Project Update 2 Due
 
 Apr 6
-: **Paper**{: .label .label-green }[SymSkill](https://symskill.github.io/)
+: **Lecture**{: .label .label-purple }Trajectory Optimization
 
 Apr 8
-: **Lecture**{: .label .label-purple }TAMP 1
+: **Paper**{: .label .label-green }[SuperMimic](https://arxiv.org/abs/2610.28480)
 
 Apr 9
 : **HW**{: .label .label-red }Problem Set 3 Due
-
-Apr 13
-: **Lecture**{: .label .label-purple }TAMP 2
-
-Apr 15
-: **Paper**{: .label .label-green }[ReKep](https://rekep-robot.github.io/)

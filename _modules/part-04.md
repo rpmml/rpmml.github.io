@@ -1,12 +1,9 @@
 ---
-title: "Conclusion"
+title: "Synthesis: Task and Motion Planning"
 ---
 
-Apr 20
-: **Project**{: .label .label-yellow }Final Project Presentations
+Apr 13
+: **Lecture**{: .label .label-purple }Task and Motion Planning
 
-Apr 22
-: **Project**{: .label .label-yellow }Final Project Presentations
-
-May 4
-: **Project**{: .label .label-yellow }Final Project Report Due (Dean's Date)
+Apr 15
+: **Paper**{: .label .label-green }[ReKep](https://rekep-robot.github.io/)
