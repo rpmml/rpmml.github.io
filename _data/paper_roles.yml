@@ -7,14 +7,14 @@
       minutes: 5
       sky: "#e1dcff"
       description: >-
-        Coordinate the full presentation before class. Introduce the paper and the speakers, keep time, and lead the discussion. Involve the audience throughout and close with a brief summary.
+        Coordinate the session before class and help the team decide the order of presentations. Introduce the paper and the speakers, keep time, and lead the discussion. Involve the audience throughout and close with a brief summary.
 
     - name: Author
       id: author
       minutes: 15
       sky: "#cfeaff"
       description: >-
-        Present the main paper. Explain the problem formulation, how the method works, and what the experiments show. Connect the paper to earlier lectures and papers.
+        Present the main paper. Explain the <a href="https://lis.csail.mit.edu/blog/2023-07-whats-your-problem/">problem formulation</a>, how the method works, and what the experiments show. Connect the paper to earlier lectures and papers.
 
     - name: Reader
       id: reader

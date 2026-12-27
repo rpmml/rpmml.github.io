@@ -17,7 +17,8 @@ nav_order: 2.5
   <p class="role-intro">
     You’ll help lead two <a href="{{ '/calendar/' | relative_url }}">paper sessions</a> this semester.
     You’ll take a large role for one paper and a small role for another.
-    Each team has seven or eight students. The times below are approximate.
+    Each team has seven or eight students.
+    I’ve included some <a href="#presentation-advice">presentation advice</a> below.
   </p>
   <p class="role-policy">
     You <strong>may not</strong> use <a href="{{ '/policies/' | relative_url }}#language-model-tools">Language Model Tools</a>
@@ -49,10 +50,6 @@ nav_order: 2.5
           </div>
         </header>
         <p>{{ role.description }}</p>
-        <details>
-          <summary>Additional details<span class="role-accessible"> for {{ role.name }}</span></summary>
-          <p>{{ role.details | default: 'Content coming soon.' }}</p>
-        </details>
       </article>
       {% endfor %}
     </div>
@@ -68,6 +65,32 @@ nav_order: 2.5
       <span>15 min for discussion</span>
       <span>5 min for transitions</span>
     </div>
+  </section>
+  <section class="role-section" aria-labelledby="presentation-advice">
+    <h2 id="presentation-advice">
+      <svg aria-hidden="true" viewBox="0 0 12 12"><use href="#role-star"/></svg>
+      Presentation advice
+    </h2>
+    <p><strong>Talk to each other before you make slides.</strong>
+      The Manager is responsible for coordinating the presentations. If you’re the Manager,
+      get the team together to decide who will introduce what and how the talks will fit together.
+      If the Author draws a diagram of the method, the Implementer can use the same diagram
+      to show us which part they implemented.</p>
+    <p><strong>Use a running example.</strong>
+      I find it much easier to follow an algorithm if I can work through a small example as you explain it.
+      Introduce the example early and give us time to understand it.
+      When you put up an equation, show us what it computes for that example.</p>
+    <p><strong>Make it fun for the audience.</strong>
+      Ask us questions as you go. Give us a few seconds to think, even if the silence feels a little awkward.
+      If someone makes an interesting point, follow up on it.</p>
+    <p><strong>Go easy on the text.</strong>
+      It’s hard to read a slide and listen to you at the same time.
+      Use large fonts and define unfamiliar terms. Try drawing your own diagram and revealing
+      it a piece at a time. Please don’t walk us through screenshots of the paper.</p>
+    <p><strong>Practice out loud with a timer.</strong>
+      If you run long, cut material. Please don’t talk faster.
+      Check for leftover template text and test your videos and transitions.
+      Practice without your notes. End with the one thing you want us to remember.</p>
   </section>
   <footer class="role-credits">
     Thanks to Astra for generating the icons and to Josh Roy for the inspiration.
