@@ -20,7 +20,7 @@ Apr 1
 : **Key Topics:** Shooting methods, model predictive control, differentiable dynamics, differential dynamic programming, direct transcription
 
 Apr 2
-: **Project**{: .label .label-yellow }Final Project Update 2 Due
+: **Project**{: .label .label-yellow }[Final Project Update 2 Due](/final_projects/#update-2)
 
 Apr 6
 : **Paper**{: .label .label-green }[SuperMimic](https://arxiv.org/abs/2610.28480)

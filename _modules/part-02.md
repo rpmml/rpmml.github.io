@@ -13,7 +13,7 @@ Feb 11
   [SymVIN (2023)](https://arxiv.org/abs/2206.03674)
 
 Feb 12
-: **Project**{: .label .label-yellow }Final Project Proposal Due
+: **Project**{: .label .label-yellow }[Final Project Proposal Due](/final_projects/#proposal)
 
 Feb 16
 : **Lecture**{: .label .label-purple }Online Planning in MDPs
@@ -49,7 +49,7 @@ Mar 4
   [SPOT (2025)](https://proceedings.mlr.press/v305/saha25a.html)
 
 Mar 5
-: **Project**{: .label .label-yellow }Final Project Update 1 Due
+: **Project**{: .label .label-yellow }[Final Project Update 1 Due](/final_projects/#update-1)
 
 Mar 9
 : No Class (Spring Recess)

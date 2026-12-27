@@ -53,6 +53,6 @@ The waitlist form will be posted here shortly.
 <li><b>Lectures.</b> The instructor lectures on a planning problem and its standard algorithms.</li>
 <li><b>Paper sessions.</b> In each session, seven or eight students lead a discussion of one paper. Each student takes a large role for one paper and a small role for another. See <a href="{{ '/paper_roles/' | relative_url }}">Paper Roles</a> for details.</li>
 <li><b>Problem sets.</b> Three problem sets, primarily coding-based (Python), cover the planning material from lectures.</li>
-<li><b>Final project.</b> Students work in teams on a research project at the intersection of planning and learning. Teams submit a proposal, two written updates, and a final report, and they present in class during the last week.</li>
+<li><b>Final project.</b> Students investigate a research question at the intersection of planning and learning. They submit a proposal, two written updates, and a final report, and they present in class during the last week. See <a href="{{ '/final_projects/' | relative_url }}">Final Projects</a> for details.</li>
 </ul>
 </p>

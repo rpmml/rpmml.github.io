@@ -1,0 +1,49 @@
+.final-projects {
+  $rule: #dedbe9;
+  $ink: #342b4b;
+
+  .project-dates {
+    margin: 1.5rem 0 2rem;
+    border-top: 1px solid $rule;
+
+    a {
+      display: grid;
+      grid-template-columns: 6.5rem 7.5rem 1fr;
+      align-items: baseline;
+      padding: .65rem .5rem;
+      border-bottom: 1px solid $rule;
+      color: $ink;
+      font-size: .9375rem;
+      text-decoration: none;
+      background-image: none;
+
+      &:hover, &:focus-visible { background: #f7f6fc; }
+    }
+
+    strong { color: $link-color; }
+    span:first-child { font-variant-numeric: tabular-nums; }
+
+    @media (max-width: 42rem) {
+      a { grid-template-columns: 1fr auto; }
+      span:first-child { grid-area: 1 / 2; }
+      span:last-child { grid-column: 1 / -1; }
+    }
+  }
+
+  section + section {
+    margin-top: 2rem;
+    border-top: 1px solid $rule;
+    padding-top: 1.5rem;
+  }
+
+  section h2 {
+    margin: 0 0 .75rem;
+    scroll-margin-top: 1.5rem;
+    color: $ink;
+    font-weight: 600;
+  }
+
+  @media print {
+    .project-dates { break-inside: avoid; }
+  }
+}
