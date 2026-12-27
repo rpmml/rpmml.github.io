@@ -141,6 +141,23 @@
     span:nth-of-type(3)::before { background: var(--transitions); }
   }
 
+  .role-rubric {
+    th {
+      color: $ink;
+      text-align: left;
+    }
+
+    thead th { background: #f1ecff; }
+    tbody th { width: 22%; }
+
+    th:nth-child(2), td:nth-child(2) {
+      min-width: 0;
+      width: 1%;
+      text-align: center;
+      font-weight: 700;
+    }
+  }
+
   .role-credits {
     margin-top: 2rem;
     padding-top: .75rem;
