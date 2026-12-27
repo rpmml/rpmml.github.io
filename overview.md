@@ -8,6 +8,16 @@ permalink: /:path/
 <h1>ECE 531/COS 531: Robot Planning Meets Machine Learning</h1>
 <h3 style="margin-top: 1em">Princeton University, Spring 2027</h3>
 <hr style="margin: 1em 0">
+
+<p class="enrollment-notice">
+<b>Enrollment:</b> The course is full for Spring 2027.
+{% if site.waitlist_form_url and site.waitlist_form_url != '' %}
+<a href="{{ site.waitlist_form_url }}">Join the waitlist</a> to be notified if a spot opens.
+{% else %}
+The waitlist form will be posted here shortly.
+{% endif %}
+</p>
+
 <p><b>Instructor:</b> <a href="https://tomsilver.github.io">Tom Silver</a></p>
 
 <p><b>Time:</b> Tuesday, Thursday 10:40 AM-12:00 PM</p>
@@ -37,15 +47,6 @@ permalink: /:path/
 </p>
 
 <p><b>Prerequisites:</b> This course is designed for graduate students and advanced undergraduates. Students should be very comfortable with Python. Machine learning experience at the level of ECE 364 or COS 324 ("Introduction to Machine Learning") is expected. The following prerequisites are recommended but not required: ECE 346 / COS 348 / MAE 346 ("Intelligent Robotic Systems") and MAE 345 / ECE 345 / COS 346 / MAE 549 ("Introduction to Robotics").</p>
-
-<p class="enrollment-notice">
-<b>Enrollment:</b> The course is full for Spring 2027.
-{% if site.waitlist_form_url and site.waitlist_form_url != '' %}
-<a href="{{ site.waitlist_form_url }}">Join the waitlist</a> to be notified if a spot opens.
-{% else %}
-The waitlist form will be posted here shortly.
-{% endif %}
-</p>
 
 <p><b>Course structure:</b>
 <ul>
