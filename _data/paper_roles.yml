@@ -1,0 +1,71 @@
+- id: large
+  title: Large roles
+  instructions: These roles involve the most preparation, even when the speaking time is short.
+  roles:
+    - name: Manager
+      id: manager
+      minutes: 5
+      sky: "#e1dcff"
+      description: >-
+        Coordinate the full presentation before class. Introduce the paper and the speakers, keep time, and lead the discussion. Involve the audience throughout and close with a brief summary.
+
+    - name: Author
+      id: author
+      minutes: 15
+      sky: "#cfeaff"
+      description: >-
+        Present the main paper. Explain the problem formulation, how the method works, and what the experiments show. Connect the paper to earlier lectures and papers.
+
+    - name: Reader
+      id: reader
+      minutes: 15
+      sky: "#ffebc2"
+      description: >-
+        Present at least three papers closely related to the main paper. Explain what we learn by reading them together. More papers aren’t necessarily better.
+
+    - name: Implementer
+      id: implementer
+      minutes: 5
+      sky: "#ffe1cc"
+      description: >-
+        Implement part of the main paper. Show the class how it works and share your code. We encourage you to use AI tools.
+
+- id: small
+  title: Small roles
+  instructions: Three or four students each choose a different role from this list.
+  roles:
+    - name: "Reviewer #2"
+      id: reviewer
+      sky: "#ffd7e2"
+      description: >-
+        Review the paper as a skeptical conference reviewer. Identify the weakest claim and explain what evidence would convince you.
+
+    - name: Founder
+      id: founder
+      sky: "#ffdfc6"
+      description: >-
+        Pitch a startup based on the paper. Tell us who your first customer would be and why they would pay for your product.
+
+    - name: Investor
+      id: investor
+      sky: "#c7efe9"
+      description: >-
+        Decide whether you would invest in a company based on this research. Explain the biggest risk and what would change your mind.
+
+    - name: Fortune Teller
+      id: fortune-teller
+      sky: "#e6d9ff"
+      description: >-
+        Predict where this line of research will go in the next five years. Be specific enough that we can tell whether you were right.
+
+    - name: Stress Tester
+      id: stress-tester
+      sky: "#d7e3ff"
+      description: >-
+        Construct a simple example where you expect the method to fail for a non-obvious reason. Draw it or demonstrate it, and walk us through the failure.
+
+    - name: Research Advisor
+      id: research-advisor
+      sky: "#f6dfb9"
+      description: >-
+        Propose a semester project for a new graduate student. Give them a research question and a concrete first experiment.

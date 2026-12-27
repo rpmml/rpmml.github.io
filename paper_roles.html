@@ -1,0 +1,69 @@
+---
+layout: page
+title: Paper Roles
+description: Roles for student-led paper sessions in Robot Planning Meets Machine Learning.
+nav_order: 2.5
+---
+
+<div class="paper-roles">
+  {% include role-art.svg %}
+
+  <h1 class="role-banner">
+    <span class="role-accessible">Paper Roles</span>
+    <svg viewBox="0 0 240 48" aria-hidden="true">
+      <use href="#role-landscape"/>
+    </svg>
+  </h1>
+  <p class="role-intro">
+    You’ll help lead two <a href="{{ '/calendar/' | relative_url }}">paper sessions</a> this semester.
+    You’ll take a large role for one paper and a small role for another.
+    Each team has seven or eight students. The times below are approximate.
+  </p>
+
+  {% for group in site.data.paper_roles %}
+  <section aria-labelledby="{{ group.id }}-roles" class="role-section">
+    <h2 id="{{ group.id }}-roles">
+      <svg aria-hidden="true" viewBox="0 0 12 12"><use href="#role-star"/></svg>
+      {{ group.title }}
+    </h2>
+    <p>{{ group.instructions }}</p>
+    <div class="role-grid">
+      {% for role in group.roles %}
+      <article class="role-card" aria-labelledby="{{ role.id }}">
+        <header style="--sky: {{ role.sky }}">
+          <svg class="role-sprite" viewBox="-2 0 48 36" aria-hidden="true">
+            <use href="#bot-{{ role.id }}"/>
+          </svg>
+          <div>
+            <h3 id="{{ role.id }}">{{ role.name }}</h3>
+            <span class="role-time">
+              <svg viewBox="0 0 12 12" aria-hidden="true"><use href="#role-clock"/></svg>
+              {{ role.minutes | default: 5 }} min
+            </span>
+          </div>
+        </header>
+        <p>{{ role.description }}</p>
+        <details>
+          <summary>Additional details<span class="role-accessible"> for {{ role.name }}</span></summary>
+          <p>{{ role.details | default: 'Content coming soon.' }}</p>
+        </details>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+  <section class="role-section" aria-labelledby="session-timing">
+    <h2 id="session-timing">Session timing</h2>
+    <p>The Manager splits their five minutes between the introduction and conclusion.
+      With eight presenters, here’s how the 80 minutes break down.</p>
+    <div class="role-budget">
+      <div aria-hidden="true"></div>
+      <span>60 min for talks</span>
+      <span>15 min for discussion</span>
+      <span>5 min for transitions</span>
+    </div>
+  </section>
+  <footer class="role-credits">
+    Thanks to Astra for generating the icons and to Josh Roy for the inspiration.
+  </footer>
+</div>

@@ -1,0 +1,293 @@
+<svg class="role-art" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true">
+  <defs>
+    <g id="role-star">
+      <path fill="#49355f" d="M5 0h2v2h1v2h2v1h2v2h-2v1H8v2H7v2H5v-2H4V8H2V7H0V5h2V4h2V2h1z"/>
+      <path fill="currentColor" d="M5 2h2v2h1v1h2v2H8v1H7v2H5V8H4V7H2V5h2V4h1z"/>
+      <path fill="#fffce8" d="M5 4h1v2H4V5h1z"/>
+    </g>
+    <g id="role-clock" fill="currentColor">
+      <path fill-rule="evenodd" d="M3 0h6v1h2v2h1v6h-1v2H9v1H3v-1H1V9H0V3h1V1h2zM3 1v1H2v1H1v6h1v1h1v1h6v-1h1V9h1V3h-1V2H9V1z"/>
+      <path d="M5 2h1.5v3.5H9V7H5z"/>
+    </g>
+    <g id="prpl-arm" fill="#b174e3" stroke="#211331" stroke-width=".85" stroke-linejoin="round">
+      <path d="M12 22Q9 17.5 4.5 17v-1.7Q10 16 13 20zM12.5 24Q8 24.5 6 29l1.5.5Q9.5 26 13 26z"/>
+      <path fill="#fac400" d="M14 19l-2-.5q-1 1-1 3.5l2.5 1zm0 4.5l-2.5.5q0 2.5 1 3l2-1z"/>
+      <path d="M2 12.5l5 1.4-1.6 6-5-1.4.5-1.6 3.3.9.7-2.7-3.3-.9zm1 12.4L3 28l-1 2.5 1.5.7 1-2 2-.5.8 1.8-2 1 .6 1.5 4-1.7-2-4.8z"/>
+    </g>
+    <g id="prpl-eyes">
+      <circle cx="19" cy="12.6" r="1.65" fill="#c989fa"/>
+      <circle cx="25" cy="12.6" r="1.65" fill="#c989fa"/>
+      <path fill="#100d1b" d="M19.7 11.5a1.15 1.15 0 1 0 0 2.2 1.02 1.02 0 0 1 0-2.2m6 0a1.15 1.15 0 1 0 0 2.2 1.02 1.02 0 0 1 0-2.2"/>
+      <path d="M20.2 15.4q1.8 1.7 3.6 0" stroke="#cd89f5" stroke-width=".85" stroke-linecap="round" fill="none"/>
+    </g>
+    <g id="prpl-badge">
+      <rect x="16" y="20.5" width="12" height="4.25" fill="#ffca09" stroke="#211331" stroke-width=".65"/>
+      <path fill="none" stroke="#7f35be" stroke-width=".65" d="M17.2 23.9v-2.4H19v1.3h-1.8m2.7 1.1v-2.4h1.8v1.3h-1.8m1-.1 1 1.2m.7 0v-2.4h1.8v1.3h-1.8m2.8-1.6v2.4h1.8"/>
+    </g>
+    <g id="bot" stroke="none" shape-rendering="geometricPrecision">
+      <ellipse cx="22" cy="34.5" rx="7.5" ry=".95" fill="#7339ab" opacity=".42"/>
+      <use href="#prpl-arm"/>
+      <use href="#prpl-arm" transform="translate(44 0) scale(-1 1)"/>
+      <g stroke="#211331" stroke-width=".85" fill="#b479e5" stroke-linejoin="round">
+        <rect x="12" y="11" width="20" height="4.5" rx="1.4" fill="#9046d0"/>
+        <path d="M13.7 18.3C12.1 11 15.8 6 22 6s9.9 5 8.3 12.3Z"/>
+        <path d="M15.7 16.9Q14.8 7.7 22 7.7t6.3 9.2z" fill="#100d1b"/>
+        <path d="M13.6 19Q11.4 28 17 31q5 3.2 10 0 5.6-3 3.4-12z"/>
+        <path fill="#9449ce" d="M14.4 28.7c2.5 0 2.8-2.8 5.2-2.8h4.8c2.4 0 2.7 2.8 5.2 2.8q-7.6 7.8-15.2 0z"/>
+      </g>
+      <path fill="#b479e5" d="M15.7 29c2.4-.4 2.5-2.1 4.6-2.1h3.2c5.8 0 4 4.9-1.5 4.9-2.5 0-4.8-1-6.3-2.8"/>
+      <use href="#prpl-eyes"/>
+      <use href="#prpl-badge"/>
+    </g>
+    <g id="prpl-hammer" stroke="#211331" stroke-width=".8" stroke-linejoin="round">
+      <rect x="-1" y="-10" width="2" height="17" rx=".6" fill="#ffcc15"/>
+      <path fill="#b479e5" d="M-7-11q3-6 8-3l2 1h3v5H3l-1-1h-5q1-2-1-2z"/>
+      <path fill="#7846b3" d="M4-13h2v5H4z"/>
+    </g>
+    <g id="prpl-books" stroke="#211331" stroke-width=".8" stroke-linejoin="round">
+      <path fill="#ff6b5a" d="M0 7h11v3H0z"/>
+      <path fill="#58d0c0" d="M1 4h11v3H1z"/>
+      <path fill="#7249b0" d="M0 1h10v3H0z"/>
+      <path fill="#fff2c5" stroke="none" d="M1 1.8h7v1.4H1zm2 3h8v1.4H3zm-2 3h8v1.4H1z"/>
+    </g>
+    <g id="prpl-glasses" fill="none" stroke="#ffcd42" stroke-width=".55">
+      <circle cx="19" cy="12.6" r="2.55"/>
+      <circle cx="25" cy="12.6" r="2.55"/>
+      <path d="M21.5 12.4h1m-6 0h-1m12 0h1"/>
+    </g>
+    <g id="bot-mascot" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <g transform="translate(3.5 16) rotate(8)">
+        <rect x="-.85" y="-8" width="1.7" height="7" fill="#ffcf03"/>
+        <rect x="-.85" y="1.5" width="1.7" height="5" rx=".6" fill="#ffcf03"/>
+        <path fill="#b47be5" d="M-1-8q-2-1-3-6h1.8l1 2v-3h2v3l1.5-2.5 2 1L1-8z"/>
+        <rect x="-1" y="-8" width="2" height="4" rx=".5" fill="#a759da"/>
+      </g>
+      <g transform="translate(40.5 16) rotate(-8)">
+        <rect x="-.85" y="-7" width="1.7" height="6" fill="#ba75de"/>
+        <rect x="-.85" y="1.5" width="1.7" height="4" rx=".5" fill="#ffca00"/>
+        <ellipse cx="-.8" cy="-9" rx="2.8" ry="6.5" fill="#ffce00"/>
+        <ellipse cx=".6" cy="-9" rx="1.6" ry="6.5" fill="#ad5cdc"/>
+      </g>
+      <g transform="translate(6 29.5) rotate(25)">
+        <path fill="#ffd019" d="M-7-2.7h3l2 1.8h2V1h-2l-2 1.7h-3zM2-1h4v2H2z"/>
+        <path d="M-6-1.5v3m1.4-3v3" stroke-width=".55"/>
+      </g>
+      <use href="#prpl-hammer" transform="translate(38 29) rotate(40) scale(.63)"/>
+    </g>
+    <g id="bot-manager" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path d="M12 13a10 9 0 0 1 20 0" stroke-width="2.3" fill="none"/>
+      <path d="M12 13a10 9 0 0 1 20 0" stroke-width="1" stroke="#75e7e3" fill="none"/>
+      <rect x="10" y="10" width="3.5" height="6" rx="1" fill="#57b6d3"/>
+      <rect x="30.5" y="10" width="3.5" height="6" rx="1" fill="#57b6d3"/>
+      <path d="M11 15q0 4 6 2" fill="none" stroke-width="1.2"/>
+      <rect x="16" y="16" width="3" height="1.6" rx=".8" fill="#58e6d8"/>
+      <g transform="translate(35 7) rotate(8)">
+        <rect width="9" height="11" rx="1" fill="#e89a4a"/>
+        <rect x="1" y="1" width="7" height="9" fill="#fffde6" stroke="none"/>
+        <path fill="#768ab9" d="M2-1h5v3H2z"/>
+        <path d="M2 4l.8.8 1.3-1.5M2 7l.8.8 1.3-1.5" stroke="#15716e" fill="none"/>
+        <path d="M5.2 4h1.5M5.2 7h1.5"/>
+      </g>
+      <path d="M3 15 7 5" stroke-width="1.3"/>
+      <path d="M6.5 6 8 2" stroke="#de5346" stroke-width="2"/>
+    </g>
+    <g id="bot-author" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path fill="#3a599c" d="M13 7c-2-3 4-4 7-4l1-2h2v2c6 1 10 4 6 6Q21 6 16 9z"/>
+      <path d="M16 5l3-1" stroke="#8dd9fd"/>
+      <path fill="#192d66" d="M15 8q6-3.2 14 0v2q-7-3-14 0z"/>
+      <g transform="rotate(11 37 13)">
+        <path fill="#f3e1ff" d="M39 14q-5-6 3-12l1 3-1 2 1 1z"/>
+        <path d="M39 14 42 5" stroke="#9650c8"/>
+        <path d="M39 13l2 1-2.5 7-1-1z" fill="#ffd013"/>
+      </g>
+      <g transform="translate(1 8) rotate(-8)">
+        <path d="M0 0h8l1 2H8v8h1v2H0v-2h1V2H0z" fill="#ffe7ac"/>
+        <path d="M0 2h8m-7 8h7M3 4h3M3 6h3M3 8h1" fill="none" stroke="#a25e3b" stroke-width=".62"/>
+        <circle cx="7" cy="9" r="1.5" fill="#e9465a"/>
+      </g>
+    </g>
+    <g id="bot-reader" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <use href="#prpl-glasses"/>
+      <path fill="#b53a58" d="M8 25q7-.8 14 2 7-2.8 14-2v7q-7 0-14 2-7-2-14-2z"/>
+      <path fill="#fff1c4" d="M9 23.5q7 0 13 3.5 6-3.5 13-3.5v6.8q-7 0-13 2.2-6-2.2-13-2.2z"/>
+      <path fill="none" d="M22 27v5.5m-11-7 8 1.7m-8 .6 7 1.5m14-3.8-7 1.7m7 .6-7 1.5" stroke="#a36b55" stroke-width=".65"/>
+      <path fill="#e33554" d="M28 25l2-.6v6l-1-1-1 1.5z" stroke="none"/>
+    </g>
+    <g id="bot-implementer" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path fill="#ffb714" d="M13 9h1a8 7 0 0 1 16 0h1v2H13z"/>
+      <path d="M20.5 8V2h3v6m-6 0V5m9 3V5" fill="#ffda52"/>
+      <path d="M14 9h16" stroke="#ffed84"/>
+      <path fill="#c2dff2" d="M2 21l2-9Q0 9 4 5l1 4 2-1-.3-4Q12 7 7 12L4 22z"/>
+      <use href="#prpl-hammer" transform="translate(39 17) rotate(-12) scale(.78)"/>
+    </g>
+    <g id="bot-reviewer" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path d="M16 10l4 .6m4 0 4-.6" stroke="#f66665" stroke-width="1.1"/>
+      <path fill="#f54852" d="M21 .6h2l-.4 2.9h-1.2z"/>
+      <circle cx="22" cy="5" r=".65" fill="#f54852" stroke-width=".45"/>
+      <g transform="rotate(12 4 15)">
+        <path fill="#fc5b63" d="M2.5 6h3v12L4 21l-1.5-3z"/>
+        <path fill="#fff" d="M2.5 8h3v2h-3zm0 10h3L4 21z"/>
+      </g>
+      <g transform="rotate(-9 39 13)">
+        <path fill="#fffbed" d="M34 6h7l3 3v10H34z"/>
+        <path fill="#c4bada" d="M41 6v3h3z"/>
+        <path stroke="#ed3356" stroke-width="1.6" d="M36.8 10l4 4m0-4-4 4"/>
+        <path d="M36 16.6h5"/>
+      </g>
+    </g>
+    <g id="bot-founder" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path fill="#e36338" d="M14 7h16v2H14z"/>
+      <path fill="#5bcade" d="M15 4h6v5h-6zm8 0h6v5h-6z"/>
+      <path d="M16.5 7 18 5.6m7 1.4 1.5-1.4" stroke="#fff" stroke-width="1.3"/>
+      <g transform="rotate(14 39 13)">
+        <path fill="#ff654d" d="M36 12l-2 5 4-1h2l4 1-2-5z"/>
+        <path fill="#fff8eb" d="M36 15Q34 8 39 2q5 6 3 13z"/>
+        <path fill="#ef5650" d="M36.4 6Q37 4 39 2q2 2 2.6 4z"/>
+        <circle cx="39" cy="10" r="1.6" fill="#71dbea"/>
+        <path fill="#ffba14" d="M37 16l2 6 2-6z"/>
+      </g>
+      <path fill="#ffdc5b" d="M3 15v-2a4 4 0 1 1 4 0v2z"/>
+      <path d="M3 16h4M2 4 1 3m7 1 1-1M5 2V1"/>
+      <path d="M3 10q-1-2 1-2.5" stroke="#fff" stroke-width="1.25" fill="none"/>
+    </g>
+    <g id="bot-investor" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path fill="#35304f" d="M15 1h14l-1 7h3v2H13V8h3z"/>
+      <path fill="#f5b326" d="M16 6h12v2H16z"/>
+      <path d="M18 2v2" stroke="#9682b2" stroke-width="1.6"/>
+      <g fill="none" stroke="#ffcd48" stroke-width=".55">
+        <circle cx="25" cy="12.6" r="2.55"/>
+        <path d="M27 14q.5 4 3 2"/>
+      </g>
+      <g transform="rotate(-22 5 13)">
+        <path fill="#3cad82" d="M0 8h10v7H0z"/>
+        <rect x="1.5" y="9.5" width="7" height="4" fill="#b9e79e" stroke="none"/>
+        <circle cx="5" cy="11.5" r="1.7" fill="#3cad82" stroke="none"/>
+      </g>
+      <circle cx="39" cy="11.5" r="5.6" fill="#ffb918"/>
+      <circle cx="38.5" cy="11" r="4" fill="#ffe05c" stroke="#df8331"/>
+      <path d="M40 9h-2.5q-2 0 0 2h2q2 2 0 2H37m1.5-5v6" fill="none" stroke="#a85830"/>
+    </g>
+    <g id="bot-fortune-teller" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path fill="#6c41ae" d="M10 9l5-2 5-6 8 .8L25 4l4 3 5 2v1H10z"/>
+      <path fill="#f6ab24" d="M15 7h14l2 1.5H13z"/>
+      <path d="M21 3v2m-1-1h2" stroke="#fff7b1"/>
+      <circle cx="39" cy="10.5" r="5" fill="#9263dc"/>
+      <circle cx="38.2" cy="9.7" r="3.8" fill="#75dbf0" stroke="none"/>
+      <path fill="#fbc13d" d="M36 15h6l1 2h-8z"/>
+      <path d="M36.5 10q0-2 2-2" fill="none" stroke="white" stroke-width="1.2"/>
+      <g stroke="none">
+        <use href="#role-star" color="#ffdd65" transform="translate(.5 5) scale(.68)"/>
+        <use href="#role-star" color="#fff382" transform="translate(7 1) scale(.35)"/>
+        <use href="#role-star" color="#ffe87d" transform="translate(31 21) scale(.45)"/>
+      </g>
+    </g>
+    <g id="bot-stress-tester" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path fill="#fff3c6" d="M16 7Q10 6 11 1q-6 8 5 9zm12 0q6-1 5-6 6 8-5 9z"/>
+      <path fill="#7e95be" d="M14 10a8 7 0 0 1 16 0z"/>
+      <path fill="#fab836" d="M21 3h2v5h7v2H14V8h7z"/>
+      <g transform="rotate(-13 39 16)">
+        <rect x="38" y="9" width="2" height="13" rx=".5" fill="#f58d45"/>
+        <rect x="33" y="6" width="12" height="6" rx=".6" fill="#8394b4"/>
+        <path fill="#d3e3f5" d="M33 6h2v6h-2zm10 0h2v6h-2z"/>
+        <path stroke="white" d="M36 7.3h5"/>
+      </g>
+      <path fill="#ffd04b" d="M0 15 5.5 5 11 15z"/>
+      <path d="M5.5 9v2m0 2v.1" stroke-width="1.5"/>
+    </g>
+    <g id="bot-research-advisor" shape-rendering="geometricPrecision" stroke="#211331" stroke-linejoin="round" stroke-linecap="round" stroke-width=".85">
+      <use href="#bot"/>
+      <path fill="#534377" d="M16 5h12v4a15 15 0 0 0-12 0z"/>
+      <path fill="#413359" d="M10 4l12-3.5L34 4 22 7z"/>
+      <path fill="none" d="M22 3.5h-9.5V9" stroke="#ffc83b" stroke-width="1.1"/>
+      <path fill="#ffba32" d="M11.5 7.5h2v3h-2z" stroke-width=".5"/>
+      <use href="#prpl-glasses"/>
+      <use href="#prpl-books" transform="translate(-.5 6)"/>
+      <path fill="#ff9e4f" d="M38 20 41 6l1 .2L40 20z"/>
+      <circle cx="41.7" cy="5.6" r="1.6" fill="#ec5661"/>
+    </g>
+    <g id="role-lettering" fill-rule="evenodd">
+      <path id="role-p" d="M0 0h5v1h1v4H5v1H2v2H0zM2 2v2h2V2z"/>
+      <path d="M8 8V2h1V1h1V0h2v1h1v1h1v6h-2V6h-2v2zM10 3v1h2V3z"/>
+      <use href="#role-p" x="16"/>
+      <path id="role-e" d="M24 0h6v2h-4v1h3v2h-3v1h4v2h-6z"/>
+      <path id="role-r" d="M32 0h5v1h1v4h-1v1h1v2h-2V6h-1V5h-1v3h-2zM34 2v1.5h2V2z"/>
+      <use href="#role-r" x="12"/>
+      <path d="M52 1h1V0h4v1h1v6h-1v1h-4V7h-1zM54 2v4h2V2zM60 0h2v6h4v2h-6z"/>
+      <use href="#role-e" x="44"/>
+      <path d="M76 1h1V0h5v2h-4v1h3v1h1v3h-1v1h-5V6h4V5h-3V4h-1z"/>
+    </g>
+    <linearGradient id="role-dawn" x2="0" y2="1">
+      <stop stop-color="#b499f2"/>
+      <stop offset=".58" stop-color="#ffd8d1"/>
+      <stop offset="1" stop-color="#fff0bd"/>
+    </linearGradient>
+    <g id="role-cloud">
+      <path fill="#fff4e3" d="M0 7h4V5h4V3h2V1h3V0h6v1h3v3h4v1h2v2h5v2H0z"/>
+      <path fill="#ffddd4" d="M3 8h8V6h2v1h6V5h5v2h4v1h3v1H3z"/>
+    </g>
+    <g id="role-pine">
+      <path fill="#3c4576" d="M4 0h2v2h1v2h1v2h1v2H8v2h2v3H8v2H2v-2H0v-3h2V8H1V6h1V4h1V2h1z"/>
+      <path fill="#40877f" d="M4 1h1v3h1v2h1v1H3v1h2v2h2v1h1v1H4v1H1v-2h2V7H2V6h1V4h1z"/>
+      <path fill="#7ac785" d="M4 2h1v3H4v1H3V4h1zm0 6h1v1H4v2H3V9h1z"/>
+    </g>
+    <g id="role-tower">
+      <path fill="#5c4b82" d="M0 11h1V9h1V7h1V5h1V3h1V0h1v3h1v2h1v2h1v2h1v2h1v2h-1v14H1V13H0z"/>
+      <path fill="#8562ca" d="M1 11h1V9h1V7h1V5h1V3h1v4h1v3h1v1z"/>
+      <path fill="#dc91e8" d="M2 10h1V8h1V6h1v3H4v2H2z"/>
+      <path fill="#db96a7" d="M2 13h7v13H2z"/>
+      <path fill="#fff1cb" d="M2 13h4v13H2zM1 12h7v1H1z"/>
+      <path fill="#695589" d="M4 15h2v4H4zm0 6h2v3H4z"/>
+    </g>
+    <g id="role-landscape">
+      <rect width="240" height="48" fill="url(#role-dawn)"/>
+      <path fill="#ffefad" d="M185 28V17h1v-3h2v-2h3v-1h8v1h3v2h2v3h1v11z"/>
+      <use href="#role-cloud" x="-10" y="7"/>
+      <use href="#role-cloud" x="85" y="4"/>
+      <use href="#role-cloud" x="139" y="16"/>
+      <use href="#role-cloud" x="175" y="21"/>
+      <use href="#role-cloud" x="223" y="3"/>
+      <path fill="#ffefd9" d="M49 6h12v1H49zm14 0h3v1h-3zm56 4h6v1h-6zm51-1h10v1h-10zm-99 18h19v1H71z"/>
+      <path fill="#b38ad5" d="M0 24h10v3h5v2h6v-2h7v-2h7v2h4v3h4v1h7v2h7v1h9v-2h6v-2h6v-2h6v-2h5v2h6v2h5v2h5v1h8v-2h6v-2h4v-3h5v-3h9v3h6v3h7v-2h5v-3h6v-3h5v-3h7v4h5v3h6v3h3v2h10v-3h10v-3h18v-3h15v27H0z"/>
+      <path fill="#7466b7" d="M0 30h10v-3h8v3h8v1h7v2h17v2h12v1h10v-2h9v-2h6v-2h7v-1h9v2h6v2h6v2h9v-2h4v-2h9v-2h6v-1h7v1h10v3h11v3h16v-2h6v-2h13v-2h20v-2h16v21H0z"/>
+      <use href="#role-tower" x="199" y="14"/>
+      <use href="#role-tower" x="221" y="12"/>
+      <path fill="#4f437b" d="M207 38V16h1v-3h2v2h2v-2h2V3h1v10h2v2h2v-2h2v3h1v22z"/>
+      <path fill="#ed4d70" d="M215 3h6v1h5v1h-2v1h2v1h-6V6h-5z"/>
+      <path fill="#ffe9bc" d="M208 17h12v3h-12zm1 4h10v15h-10z"/>
+      <path fill="#dc98a6" d="M217 17h3v3h-3zm-1 4h4v14h-4zm-6-2h2v1h-2zm1 7h2v1h-2z"/>
+      <path fill="#574978" d="M211 22h1v3h-1zm3 0h1v3h-1zm3 0h1v3h-1zm-6 14v-6h1v-2h4v2h1v6z"/>
+      <path fill="#548875" d="M0 35h11v-2h9v1h6v2h21v-2h14v1h6v1h17v2h17v-1h12v-1h7v-1h31v-2h23v2h11v1h11v-2h8v-1h9v1h8v-2h19v16H0z"/>
+      <path fill="#9ed881" d="M0 37h30v2h29v-2h9v2h23v1h21v-2h19v-1h35v1h25v-1h13v-1h13v1h23v11H0z"/>
+      <path fill="#ffe18c" d="M213 34h3v1h-5v1h-4v1h-3v1h-3v1h-3v2h-7v1h-12v2h-6v4h-40v-2h9v-2h12v-2h14v-2h14v-1h8v-1h6v-1h5v-1h5v-1h4v-1z"/>
+      <use href="#role-pine" transform="translate(-5 17) scale(2.2)"/>
+      <use href="#role-pine" transform="translate(11 25) scale(1.45)"/>
+      <use href="#role-pine" x="25" y="30"/>
+      <use href="#role-pine" x="193" y="27"/>
+      <use href="#role-pine" x="222" y="27"/>
+      <use href="#role-pine" transform="translate(228 15) scale(2.15)"/>
+      <path fill="#448475" d="M0 41h21v2h19v1h16v2h9v2H0zm240-1h-11v1h-24v1h-12v3h-9v3h56z"/>
+      <path fill="#6bb66d" d="M0 38h6v2h19v1h8v1h6v2H22v-1h-9v2H0zm240-1h-5v2h-12v1h-4v1h-10v2h13v-1h9v2h9zM46 42h5v1h-5zm30-1h3v1h-3zm30 2h8v1h-8zm19-3h3v1h-3z"/>
+      <path fill="#fff4a7" d="M7 41h2v2H7zm12 3h1v1h-1zm12-4h2v2h-2zm21 2h2v1h-2zm34 2h2v1h-2zm12-3h2v1h-2zm94 3h2v1h-2zm17-4h2v2h-2zm12 4h1v1h-1zm12-4h2v2h-2z"/>
+      <path fill="#ff8da5" d="M15 41h2v2h-2zm9 4h2v2h-2zm43-3h1v1h-1zm49 2h2v1h-2zm86-2h2v2h-2zm18-3h2v2h-2zm7 6h2v2h-2z"/>
+      <use href="#bot-mascot" transform="translate(145 1) scale(1.24)"/>
+      <use href="#role-star" color="#fff78f" transform="translate(24 6) scale(.6)"/>
+      <use href="#role-star" color="#fff78f" transform="translate(139 6) scale(.5)"/>
+      <use href="#role-star" color="#fff78f" transform="translate(184 5) scale(.45)"/>
+      <g transform="translate(18 14) scale(1.5)">
+        <use href="#role-lettering" y="1.5" stroke="#705191" stroke-width="2"/>
+        <use href="#role-lettering" stroke="#fff8df" stroke-width="2.2"/>
+        <use href="#role-lettering" fill="#382952"/>
+      </g>
+    </g>
+  </defs>
+</svg>
