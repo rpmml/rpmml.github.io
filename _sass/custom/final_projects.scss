@@ -43,7 +43,13 @@
     font-weight: 600;
   }
 
+  .project-example {
+    border-left: 3px solid #9280be;
+    padding-left: 1rem;
+    color: $ink;
+  }
+
   @media print {
-    .project-dates { break-inside: avoid; }
+    .project-dates, .project-example { break-inside: avoid; }
   }
 }
