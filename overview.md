@@ -18,6 +18,8 @@ The waitlist form will be posted here shortly.
 {% endif %}
 </p>
 
+{% include paper-preferences.html %}
+
 <p><b>Instructor:</b> <a href="https://tomsilver.github.io">Tom Silver</a></p>
 
 <p><b>Time:</b> Tuesday, Thursday 10:40 AM-12:00 PM</p>
