@@ -9,6 +9,8 @@ parent: Fall 2025
 
 *This page is an archive of the Fall 2025 offering of the course. See the [current course website](/).*
 
+The **Code** links on the [Fall 2025 calendar](/fall2025/calendar/) point to the final starter files and tests for each homework. You need access to the course repository to view them. The instructions below describe the original submission process. Pulling from `main` will give you the current course code.
+
 ---
 
 ## One-Time Setup
@@ -23,7 +25,7 @@ Use the access code **WJJPZ8** to enroll in [the Gradescope course](https://www.
 
 ### Fork the Course Code
 
-After you get access to [the course code](https://github.com/rpmml/rpmml-code), you should [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) it. You will write and submit homework code through your fork.
+After you get access to [the course code](https://github.com/rpmml/rpmml-code/tree/fall2025-hw3), you should [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) it. You will write and submit homework code through your fork.
 
 ![GitHub fork illustration](/assets/images/github-fork-illustration.png)
 
