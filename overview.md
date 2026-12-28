@@ -31,13 +31,7 @@ The waitlist form will be posted here shortly.
 
 <hr>
 
-<p><b>Course description:</b> Planning and learning are essential for intelligent robots. In this graduate course, we consider how planning and learning can be combined to accomplish difficult tasks over long time horizons with sparse feedback, complicated constraints, and multiple forms of uncertainty. The course combines lectures and student-led paper sessions in three parts.</p>
-<ol>
-<li><b>Discrete Planning.</b> We study how robots search for sequences of actions that achieve a goal.</li>
-<li><b>Planning under Uncertainty.</b> We consider how robots choose actions when they have incomplete information about the current state or the outcomes of their actions.</li>
-<li><b>Continuous Planning.</b> We study how robots find collision-free paths and optimize trajectories subject to dynamics.</li>
-</ol>
-<p>We conclude with <b>Task and Motion Planning</b>, where robots must decide both which actions to take and how to carry them out.</p>
+<p><b>Course description:</b> Planning and learning are essential for intelligent robots. In this graduate course, we consider how planning and learning can be combined to accomplish difficult tasks over long time horizons with sparse feedback, complicated constraints, and multiple forms of uncertainty. The course combines lectures and student-led paper sessions.</p>
 
 <p><b>Key questions:</b> Throughout the course, we revisit the following questions:
 <ol>
