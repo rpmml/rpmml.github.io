@@ -12,7 +12,7 @@ Sep 4
 
 Sep 8
 : **HW**{: .label .label-red }HW0 Due
-  : [PDF](/assets/pdf/hw/hw0.pdf) \| [LaTeX](/assets/pdf/hw/hw0.zip)
+  : [PDF](/assets/pdf/hw/hw0.pdf) \| [LaTeX](/assets/pdf/hw/hw0.zip) \| [Code](https://github.com/rpmml/rpmml-code/tree/fall2025-hw0/assignments/homework0)
 
 Sep 9
 : **Lecture**{: .label .label-purple }Online Planning in MDPs
@@ -24,7 +24,7 @@ Sep 11
 
 Sep 16
 : **HW**{: .label .label-red }HW1 Due
-  : [PDF](/assets/pdf/hw/hw1.pdf) \| [LaTeX](/assets/pdf/hw/hw1.zip)
+  : [PDF](/assets/pdf/hw/hw1.pdf) \| [LaTeX](/assets/pdf/hw/hw1.zip) \| [Code](https://github.com/rpmml/rpmml-code/tree/fall2025-hw1/assignments/homework1)
 
 : **Lecture**{: .label .label-purple }Partial Observability
   : [PDF](/assets/pdf/lecture_slides/RPMML-2025-Lecture4.pdf) \| [PPT](/assets/pdf/lecture_slides/RPMML-2025-Lecture4.pptx)
@@ -35,7 +35,7 @@ Sep 18
 
 Sep 23
 : **HW**{: .label .label-red }HW2 Due
-  : [PDF](/assets/pdf/hw/hw2.pdf) \| [LaTeX](/assets/pdf/hw/hw2.zip)
+  : [PDF](/assets/pdf/hw/hw2.pdf) \| [LaTeX](/assets/pdf/hw/hw2.zip) \| [Code](https://github.com/rpmml/rpmml-code/tree/fall2025-hw2/assignments/homework2)
 
 : **Lecture**{: .label .label-purple }Planning in Factored Spaces
   : [PDF](/assets/pdf/lecture_slides/RPMML-2025-Lecture6.pdf) \| [PPT](/assets/pdf/lecture_slides/RPMML-2025-Lecture6.pptx)
@@ -66,4 +66,4 @@ Oct 9
 
 Oct 10
 : **HW**{: .label .label-red }HW3 Due
-  : [PDF](/assets/pdf/hw/hw3.pdf) \| [LaTeX](/assets/pdf/hw/hw3.zip)
+  : [PDF](/assets/pdf/hw/hw3.pdf) \| [LaTeX](/assets/pdf/hw/hw3.zip) \| [Code](https://github.com/rpmml/rpmml-code/tree/fall2025-hw3/assignments/homework3)
