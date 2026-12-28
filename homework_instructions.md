@@ -96,4 +96,4 @@ When the autograder finishes, check that you see a score and the results for eac
 
 ## Troubleshooting
 
-If you run into any technical trouble, please don't hesitate to ask on Ed. If your question includes your code or written answers, make a private post to the course staff.
+If you run into any technical trouble, please don't hesitate to ask on [Ed](https://edstem.org/us/courses/109619/discussion). If your question includes your code or written answers, make a private post to the course staff.

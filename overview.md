@@ -25,6 +25,8 @@ The waitlist form will be posted here shortly.
 <p><b>Time:</b> Tuesday, Thursday 10:40 AM-12:00 PM</p>
 <p><b>Location:</b> To be announced</p>
 
+<p>We'll use <a href="https://edstem.org/us/courses/109619/discussion"><b>Ed</b></a> for questions and course announcements. If you're registered for the course, you should automatically have access.</p>
+
 <p><b>Previous offerings:</b> <a href="/fall2025/">Fall 2025</a></p>
 
 <hr>
