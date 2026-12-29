@@ -18,6 +18,11 @@ The waitlist form will be posted here shortly.
 {% endif %}
 </p>
 
+<p style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem">
+  <a class="btn btn-primary" href="https://forms.gle/JTqrUAYcUb4tp1hv7">Course registration form</a>
+  <span>If you’re enrolled, fill this out to get access to the problem set code.</span>
+</p>
+
 {% include paper-preferences.html %}
 
 <p><b>Instructor:</b> <a href="https://tomsilver.github.io">Tom Silver</a></p>
