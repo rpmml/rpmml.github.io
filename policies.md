@@ -31,3 +31,5 @@ nav_order: 6
 
 <h3>Participation</h3>
 <p>Your participation grade reflects your engagement as an audience member during lectures and paper presentations. Attendance is required, but stuff happens. If you miss one class, you don’t need to let the course staff know. Repeated absences will lower your participation grade. In extreme cases, you may be dropped from the course.</p>
+
+<p>Laptops and phones are not allowed on paper presentation days. You’re welcome to use them on lecture days.</p>
